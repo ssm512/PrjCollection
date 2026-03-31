@@ -2,6 +2,7 @@ package Collection01;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.List;
 
 public class TestArrayList {
 
@@ -21,7 +22,8 @@ public class TestArrayList {
 		// ------------------------------------------------------------
 		// ArrayList import 해야됨
 		// 추가는 변수.add(값);
-		ArrayList<Integer> numList	=	new ArrayList<>();
+		//ArrayList<Integer> numList	=	new ArrayList<>();
+		List<Integer> numList	=	new ArrayList<>();
 		numList.add(10);
 		numList.add(20);
 		numList.add(30);

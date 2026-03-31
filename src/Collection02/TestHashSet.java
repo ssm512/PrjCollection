@@ -2,12 +2,14 @@ package Collection02;
 
 import java.util.HashSet;
 import java.util.Iterator;
+import java.util.Set;
 
 public class TestHashSet {
 
 	public static void main(String[] args) {
 		
-		HashSet<String> set		=	new HashSet<>();
+		//HashSet<String> set		=	new HashSet<>();
+		Set<String> set		=	new HashSet<>();
 		set.add("Java");
 		set.add("Html");
 		set.add("Oracle");
